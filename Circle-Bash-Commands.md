@@ -9,8 +9,7 @@ Terminate queue processing.
 
 Exit Status:
 
-<blockquote>Returns 0 unless an error occurs. </blockquote>
-
+* Returns 0 unless an error occurs. 
 
 circle_begin
 ============
@@ -22,8 +21,7 @@ Begin creation and processing of the distributed work queue.
 
 Exit Status:
 
-<blockquote>Returns 0 unless an error occurs. </blockquote>
-
+* Returns 0 unless an error occurs. 
 
 circle_cb_create
 ================
@@ -47,8 +45,7 @@ If FUNC is omitted, no function will be associated with work creation. This can 
 
 Exit Status:
 
-<blockquote>Returns 0 unless an invalid function is given or an error occurs. </blockquote>
-
+* Returns 0 unless an invalid function is given or an error occurs. 
 
 circle_cb_process
 =================
@@ -72,8 +69,7 @@ If FUNC is omitted, no function will be associated with work processing. This ca
 
 Exit Status:
 
-<blockquote>Returns 0 unless an invalid function is given or an error occurs. </blockquote>
-
+* Returns 0 unless an invalid function is given or an error occurs. 
 
 circle_checkpoint
 =================
@@ -87,8 +83,7 @@ Write a file called circle${circle_rank}.txt containing the current queue state 
 
 Exit Status:
 
-<blockquote>Returns 0 unless an error occurs. </blockquote>
-
+* Returns 0 unless an error occurs. 
 
 circle_dequeue
 ==============
@@ -110,8 +105,7 @@ Arguments:
 
 Exit Status:
 
-<blockquote>Returns 0 unless an error occurs. </blockquote>
-
+* Returns 0 unless an error occurs. 
 
 circle_enable_logging
 =====================
@@ -133,8 +127,7 @@ Arguments:
 
 Exit Status:
 
-<blockquote>Returns 0 unless an invalid option is given. </blockquote>
-
+* Returns 0 unless an invalid option is given. 
 
 circle_enqueue
 ==============
@@ -156,8 +149,7 @@ Arguments:
 
 Exit Status:
 
-<blockquote>Returns 0 unless an error occurs. </blockquote>
-
+* Returns 0 unless an error occurs. 
 
 circle_finalize
 ===============
@@ -171,8 +163,7 @@ Invoke CIRCLE_finalize().
 
 Exit Status:
 
-<blockquote>Always succeeds. </blockquote>
-
+* Always succeeds. 
 
 circle_read_restarts
 ====================
@@ -186,8 +177,7 @@ Read queue contents from a file called circle${circle_rank}.txt, which was previ
 
 Exit Status:
 
-<blockquote>Returns 0 unless an error occurs. </blockquote>
-
+* Returns 0 unless an error occurs. 
 
 circle_set_options
 ==================
@@ -211,5 +201,4 @@ Multiple flags can be provided (space-separated).  If no flags are provided, Lib
 
 Exit Status:
 
-<blockquote>Returns 0 unless an invalid option is given. </blockquote>
-
+* Returns 0 unless an invalid option is given. 
