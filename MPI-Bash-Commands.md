@@ -1,7 +1,6 @@
-MPI-Bash Commands
-==================
+
 mpi_abort
----------
+=========
 
 **mpi_abort** [n]
 
@@ -10,7 +9,7 @@ Exits not only the caller's shell (with a status of N) but also all remote shell
 This command should be used only in extreme circumstances.  It is better for each process to exit normally on its own. 
 
 mpi_allreduce
--------------
+=============
 
 **mpi_allreduce** [-O operation] number name
 
@@ -45,7 +44,7 @@ Exit Status:
 > Returns 0 unless an invalid option is given or an error occurs. 
 
 mpi_barrier
------------
+===========
 
 **mpi_barrier**
 
@@ -57,7 +56,7 @@ Exit Status:
 > Returns 0 unless an invalid option is given or an error occurs. 
 
 mpi_bcast
----------
+=========
 
 **mpi_bcast** [message] name
 
@@ -81,7 +80,7 @@ Exit Status:
 > Returns 0 unless an invalid option is given or an error occurs. 
 
 mpi_comm_rank
--------------
+=============
 
 **mpi_comm_rank** name
 
@@ -101,7 +100,7 @@ Exit Status:
 > Returns 0 unless an invalid option is given. 
 
 mpi_comm_size
--------------
+=============
 
 **mpi_comm_size** name
 
@@ -121,7 +120,7 @@ Exit Status:
 > Returns 0 unless an invalid option is given. 
 
 mpi_exscan
-----------
+==========
 
 **mpi_exscan** [-O operation] number name
 
@@ -152,7 +151,7 @@ Exit Status:
 > Returns 0 unless an invalid option is given or an error occurs. 
 
 mpi_finalize
-------------
+============
 
 **mpi_finalize**
 
@@ -164,7 +163,7 @@ Exit Status:
 > Always succeeds.  However, the MPI standard does not define what happens after MPI_Finalize() is called.  Consequently, the shell or shell script should exit immediately after mpi_finalize returns. 
 
 mpi_init
---------
+========
 
 **mpi_init**
 
@@ -176,7 +175,7 @@ Exit Status:
 > Returns success if MPI successfully initialized and all MPI-Bash builtins were loaded into the shell. 
 
 mpi_recv
---------
+========
 
 **mpi_recv** [-t tag] rank name
 
@@ -208,7 +207,7 @@ Exit Status:
 > Returns 0 unless an invalid option is given or an error occurs. 
 
 mpi_scan
---------
+========
 
 **mpi_scan** [-O operation] number name
 
@@ -239,7 +238,7 @@ Exit Status:
 > Returns 0 unless an invalid option is given or an error occurs. 
 
 mpi_send
---------
+========
 
 **mpi_send** [-t tag] rank message
 
