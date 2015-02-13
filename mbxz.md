@@ -27,7 +27,7 @@ Options
   <dd>If the target file already exists, delete it before compressing.</dd>
 
   <dt><strong>-S</strong> <it>.suf</it></dt>
-  <dd>When compressing, use <it>.suf</it> as the suffix for the target fileinstead of <strong>.xz</strong>.</dd>
+  <dd>When compressing, use <it>.suf</it> as the suffix for the target file instead of <strong>.xz</strong>.</dd>
 
   <dt><strong>-C</strong> <it>check</it></dt>
   <dd>Specify the type of the integrity check.</dd>
@@ -36,19 +36,19 @@ Options
   <dd>Select a compression preset level.  The default is <strong>-6</strong>.</dd>
 
   <dt><strong>-e</strong></dt>
-  <dd>Use a slower variant of the selected compression preset level(<strong>-0</strong> ... <strong>-9</strong>) to hopefully get a little bit bettercompression ratio, but with bad luck this can also make it worse.Compressor memory usage increases a little at preset levels<strong>-0</strong> ... <strong>-3</strong>.</dd>
+  <dd>Use a slower variant of the selected compression preset level (<strong>-0</strong> ... <strong>-9</strong>) to hopefully get a little bit better compression ratio, but with bad luck this can also make it worse. Compressor memory usage increases a little at preset levels <strong>-0</strong> ... <strong>-3</strong>.</dd>
 
   <dt><strong>-M</strong> <it>limit</it></dt>
   <dd>Set a memory usage limit for compression.</dd>
 
   <dt><strong>-q</strong></dt>
-  <dd>Suppress warnings and notices.  Specify this twice to suppress errors,too.</dd>
+  <dd>Suppress warnings and notices.  Specify this twice to suppress errors, too.</dd>
 
   <dt><strong>-v</strong></dt>
-  <dd>Be verbose.  Specifying <strong>-v</strong> twice will give even more verboseoutput.</dd>
+  <dd>Be verbose.  Specifying <strong>-v</strong> twice will give even more verbose output.</dd>
 
   <dt><strong>-Q</strong></dt>
-  <dd>Don't set the exit status to 2 even if a condition worth a warning wasdetected.  This option doesn't affect the verbosity level, thus both<strong>-q</strong> and <strong>-Q</strong> have to be used to not display warnings and tonot alter the exit status.</dd>
+  <dd>Don't set the exit status to 2 even if a condition worth a warning was detected.  This option doesn't affect the verbosity level, thus both <strong>-q</strong> and <strong>-Q</strong> have to be used to not display warnings and to not alter the exit status.</dd>
 </dl>
 
 See the **xz** manual page for further explanations of many of those options.
