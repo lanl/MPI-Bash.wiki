@@ -10,3 +10,4 @@ MPI-Bash adds a number of [MPI](http://www.mpi-forum.org/) commands and a number
   - [Example of MPI functions](https://github.com/losalamos/MPI-Bash/blob/master/examples/testmpi)
   - [Example of Libcircle functions](https://github.com/losalamos/MPI-Bash/blob/master/examples/testcircle)
   - [MPI ping-pong benchmark](https://github.com/losalamos/MPI-Bash/blob/master/examples/pingpong)
+* [Copyright and license](https://github.com/losalamos/MPI-Bash/blob/master/LICENSE.md)
