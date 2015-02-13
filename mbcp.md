@@ -1,14 +1,14 @@
-NAME
+Name
 ====
 
 mbcp&mdash;Copy files in parallel with MPI-Bash
 
-SYNOPSIS
+Synopsis
 ========
 
 **mbcp** [**-r**] [**-v**] [**-n**] [**-P**] [**-p**] [**-a**] *source file*|*source directory*... *target file*|*target directory*
 
-DESCRIPTION
+Description
 ===========
 
 **mbcp** is a parallel version of the standard **cp** command, designed to copy large files or large numbers of files&mdash;or even large numbers of large files&mdash;by distributing the work across a set of computers that share a filesystem.  It can copy
@@ -19,7 +19,7 @@ DESCRIPTION
 
 **mbcp** is a **bash** script that uses MPI-Bash functions for communication.  It should therefore be run like any other MPI program (typically with **mpirun** or **mpiexec**).
 
-OPTIONS
+Options
 =======
 
 **mbcp** accepts only a subset of **cp**'s options:
@@ -46,7 +46,7 @@ OPTIONS
 
 In addition, at least one source file or directory and exactly one target file or directory must be specified on the command line.
 
-EXAMPLES
+Examples
 ========
 
 Use 16 processes to copy one file to another:
@@ -61,22 +61,22 @@ Use 128 processes to copy one directory to another, with verbose reporting:
 
 
 
-BUGS
+Bugs
 ====
 
 I sometimes see segmentation faults when MPI-Bash programs exit.  I don't know why.
 
-AUTHOR
+Author
 ======
 
 Scott Pakin, *pakin@lanl.gov*
 
-COPYRIGHT
+Copyright
 =========
 
 Copyright &copy; 2015 Los Alamos National Security, LLC
 
-SEE ALSO
+See also
 ========
 
 *cp*(1), *mpirun*(1), MPI-Bash <<https://github.com/losalamos/MPI-Bash>>
