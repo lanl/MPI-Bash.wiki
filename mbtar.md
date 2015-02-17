@@ -53,6 +53,11 @@ Bugs
 
 I sometimes see segmentation faults when MPI-Bash programs exit.  I don't know why.
 
+Notes
+=====
+
+**mbtar** requires Circle-Bash (MPI-Bash with Libcircle extensions) to operate.
+
 Author
 ======
 
