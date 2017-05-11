@@ -66,7 +66,7 @@ Scott Pakin, *pakin@lanl.gov*
 Copyright
 =========
 
-Copyright &copy; 2015 Los Alamos National Security, LLC
+Copyright &copy; 2017 Los Alamos National Security, LLC
 
 See also
 ========
